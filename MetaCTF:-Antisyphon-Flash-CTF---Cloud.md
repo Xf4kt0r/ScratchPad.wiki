@@ -1,6 +1,6 @@
-MetaCTF: Antisyphon Flash CTF - Cloud
+# MetaCTF: Antisyphon Flash CTF - Cloud
 
-Challenge: Breaching Buckets
+## Challenge: Breaching Buckets
 
 Initially, I looked at this challenge and thought it might have something to do with steganography due to the use of the photos. However, I spent a little time with the image and couldn't find anything glaringly obvious so I put it down for awhile. I came back and reread the description and thought maybe I could traverse the directories.
 
